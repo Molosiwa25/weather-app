@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Advanced Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>🌦️ Weather App</h1>
+
+  <button onclick="toggleMode()">🌗 Toggle Mode</button>
+
+  <div class="search">
+    <input type="text" id="city" placeholder="Enter city (e.g Johannesburg)">
+    <button onclick="getWeather()">Search</button>
+    <button onclick="getLocationWeather()">📍 Use My Location</button>
+  </div>
+
+  <div id="weather-box" class="hidden">
+    <h2 id="city-name"></h2>
+    <img id="icon" />
+    <p id="temp"></p>
+    <p id="condition"></p>
+    <p id="humidity"></p>
+    <p id="wind"></p>
+  </div>
+
+  <div id="forecast"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

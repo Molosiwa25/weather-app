@@ -1,0 +1,52 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #3b82f6, #06b6d4);
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+  color: white;
+  transition: 0.3s;
+}
+
+.container {
+  background: rgba(0,0,0,0.3);
+  padding: 25px;
+  border-radius: 12px;
+  width: 340px;
+  text-align: center;
+}
+
+input, button {
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+
+button {
+  background: #22c55e;
+  color: white;
+  cursor: pointer;
+}
+
+.hidden {
+  display: none;
+}
+
+#forecast div {
+  background: rgba(255,255,255,0.2);
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+/* Light mode */
+.light {
+  background: #f1f5f9;
+  color: black;
+}
+
+.light .container {
+  background: white;
+  color: black;
+}
